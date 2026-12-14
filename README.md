@@ -15,16 +15,13 @@ I design complex products so people can make clear decisions. Seven-plus years a
 ## Selected work
 
 - **[Napiyo](https://github.com/Nischhalsubba/Napiyo)** — Land measurement made local, practical, and clear.
-  *Product logic · Information design · Local context*
 - **[DesignOps Orchestrator](https://github.com/Nischhalsubba/design-ops-orchestrator)** — Tokens, content, quality, and handoff as one operating flow.
-  *Systems thinking · Workflow design · Design-to-code*
 - **[HR Payroll](https://github.com/Nischhalsubba/HR-Payroll-Management)** — Permissions, onboarding, and daily administration made clear.
-  *Enterprise UX · Workflow clarity · Admin systems*
 - **[Portfolio and case studies](https://nischhalsubba.com.np/#work)** — Full project work, including my specific contributions to each engagement.
 
 ### Public tools
 
-- **[BindForge NW](https://github.com/Nischhalsubba/BindForge-NW)** — Local-first Neverwinter keybind workbench with key capture, conflict review, and reversible command exports. [Try the app](https://neverwinterkeybind.netlify.app)
+- **[BindForge NW](https://github.com/Nischhalsubba/BindForge-NW)** — Local-first Neverwinter keybind workbench — capture, conflict review, reversible exports. [Try the app](https://neverwinterkeybind.netlify.app)
 - **[Nepal Work Atlas](https://github.com/Nischhalsubba/Nepal-Work-Atlas)** — Nepal labor-market explorer that separates official employment statistics from individually verified hiring evidence.
 
 ## Practice
