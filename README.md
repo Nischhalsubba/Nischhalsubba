@@ -1,14 +1,22 @@
+<!--
+  Profile design system
+  Concept: "Complexity, made legible" — an editorial dashboard, not a stats template.
+  Tokens: Ink #111318 · Panel #0D1117 · Accent violet #6C63FF (light) / #8A63FF (dark)
+  Rules: numbered sections · left-aligned editorial layout · dark panels in both
+  GitHub themes (generated cards carry their own light-scheme styles) · no snake,
+  no typing widget, no view counter. Assets in profile/ are self-hosted; keep
+  filenames stable so the GitHub Actions refresh workflows keep working.
+-->
+
 <a href="https://nischhalsubba.com.np/">
   <img width="100%" src="./profile/designer-dashboard-hero.svg" alt="Nischhal Raj Subba — Senior Product Designer focused on complex products, design systems, and design-to-engineering delivery">
 </a>
 
-<div align="center">
-
 <p>
-  <a href="https://nischhalsubba.com.np/"><img src="https://img.shields.io/badge/View%20my%20work-111318?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/nischhal"><img src="https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://app.uxcel.com/ux/nischhal"><img src="https://img.shields.io/badge/Uxcel-6457FF?style=for-the-badge" alt="Uxcel"></a>
-  <a href="mailto:hinischalsubba@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://nischhalsubba.com.np/"><img src="https://img.shields.io/badge/View%20my%20work-111318?style=flat-square&logo=safari&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/nischhal"><img src="https://img.shields.io/badge/Let's%20connect-21262D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://app.uxcel.com/ux/nischhal"><img src="https://img.shields.io/badge/Uxcel-21262D?style=flat-square" alt="Uxcel"></a>
+  <a href="mailto:hinischalsubba@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p>
@@ -18,8 +26,6 @@
   <a href="https://github.com/pulls?q=is%3Apr+author%3ANischhalsubba"><img src="./profile/badge-prs.svg" alt="Pull requests authored"></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3ANischhalsubba+is%3Amerged"><img src="./profile/badge-merged.svg" alt="Merged pull requests"></a>
 </p>
-
-</div>
 
 ---
 
@@ -34,12 +40,12 @@ I’m **Nischhal Raj Subba**, a Senior Product Designer based in Nepal with 7+ y
 I work across **product strategy, UX research, information architecture, interaction design, accessible UI, prototyping, design systems, and design-to-engineering delivery**.
 
 <p>
-  <img src="https://img.shields.io/badge/Product%20Design-151B2A?style=flat-square" alt="Product Design">
+  <img src="https://img.shields.io/badge/Product%20Design-111318?style=flat-square" alt="Product Design">
   <img src="https://img.shields.io/badge/Design%20Systems-6C63FF?style=flat-square" alt="Design Systems">
-  <img src="https://img.shields.io/badge/UX%20Research-151B2A?style=flat-square" alt="UX Research">
-  <img src="https://img.shields.io/badge/Accessibility-151B2A?style=flat-square" alt="Accessibility">
-  <img src="https://img.shields.io/badge/Prototyping-151B2A?style=flat-square" alt="Prototyping">
-  <img src="https://img.shields.io/badge/Design%20%E2%86%92%20Engineering-4CA8FF?style=flat-square" alt="Design to Engineering">
+  <img src="https://img.shields.io/badge/UX%20Research-21262D?style=flat-square" alt="UX Research">
+  <img src="https://img.shields.io/badge/Accessibility-21262D?style=flat-square" alt="Accessibility">
+  <img src="https://img.shields.io/badge/Prototyping-21262D?style=flat-square" alt="Prototyping">
+  <img src="https://img.shields.io/badge/Design%20%E2%86%92%20Engineering-21262D?style=flat-square" alt="Design to Engineering">
 </p>
 
 </td>
@@ -51,13 +57,36 @@ I work across **product strategy, UX research, information architecture, interac
 </tr>
 </table>
 
-<p align="center">
-  <img width="100%" src="./profile/process.svg" alt="Product design process: frame, structure, prototype, and ship">
+---
+
+## 01 — Selected Work
+
+<a href="https://nischhalsubba.com.np/#work">
+  <img width="100%" src="./profile/project-grid.svg" alt="Selected product work by Nischhal Raj Subba">
+</a>
+
+<p>
+  <a href="https://github.com/Nischhalsubba/design-ops-orchestrator"><strong>DesignOps Orchestrator</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nischhalsubba/HR-Payroll-Management"><strong>HR Payroll</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nischhalsubba/Napiyo"><strong>Napiyo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Nischhalsubba/nischhalsubba.com.np"><strong>Portfolio</strong></a>
 </p>
+
+### Public tools
+
+- **[BindForge NW](https://github.com/Nischhalsubba/BindForge-NW)** — local-first Neverwinter keybind workbench with key capture, conflict review, and reversible command exports. [Try the app](https://neverwinterkeybind.netlify.app).
+- **[Nepal Work Atlas](https://github.com/Nischhalsubba/Nepal-Work-Atlas)** — Nepal labor-market data explorer that separates official employment statistics from individually verified hiring evidence.
 
 ---
 
-## Professional background
+## 02 — Principle & process
+
+<img width="100%" src="./profile/process.svg" alt="Product design process: frame, structure, prototype, and ship">
+
+### Professional background
 
 My work spans enterprise software, B2B SaaS, fintech, Web3 and native mobile products. I collaborate with product managers, engineers and stakeholders from discovery through implementation review.
 
@@ -69,16 +98,26 @@ My work spans enterprise software, B2B SaaS, fintech, Web3 and native mobile pro
 
 I aim to make complex products easier to understand and use, balancing user needs, business objectives, accessibility, technical feasibility and maintainability. Open to remote senior and lead product design roles and selected collaborations.
 
+---
 
-## GitHub Activity
+## 03 — Toolkit
 
-<p align="center">
-  <img width="100%" src="./profile/github-stats.svg" alt="Nischhal Raj Subba's GitHub activity statistics">
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop">
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Illustrator">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Accessibility-111318?style=flat-square" alt="Accessibility">
 </p>
 
-<p align="center">
-  <img width="100%" src="./profile/github-contributions.svg" alt="Nischhal Raj Subba's GitHub contribution activity graph">
-</p>
+---
+
+## 04 — GitHub Activity
+
+<img width="100%" src="./profile/github-stats.svg" alt="Nischhal Raj Subba's GitHub activity statistics">
+
+<img width="100%" src="./profile/github-contributions.svg" alt="Nischhal Raj Subba's GitHub contribution activity graph">
 
 <table>
 <tr>
@@ -92,7 +131,11 @@ I aim to make complex products easier to understand and use, balancing user need
 ### Contribution streak
 
 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-  <img width="100%" src="https://streak-stats.demolab.com?user=Nischhalsubba&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8A63FF&fire=F36DB7&currStreakLabel=4CA8FF" alt="Nischhal Raj Subba's GitHub contribution streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Nischhalsubba&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8A63FF&fire=F36DB7&currStreakLabel=4CA8FF">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Nischhalsubba&theme=default&hide_border=true&background=FFFFFF&ring=8A63FF&fire=F36DB7&currStreakLabel=6C63FF">
+    <img width="100%" src="https://streak-stats.demolab.com?user=Nischhalsubba&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8A63FF&fire=F36DB7&currStreakLabel=4CA8FF" alt="Nischhal Raj Subba's GitHub contribution streak">
+  </picture>
 </a>
 
 </td>
@@ -101,48 +144,26 @@ I aim to make complex products easier to understand and use, balancing user need
 
 ### Public GitHub milestones
 
-<p align="center">
-  <img width="100%" src="./profile/github-milestones.svg" alt="Nischhal Raj Subba's public GitHub milestones">
-</p>
+<img width="100%" src="./profile/github-milestones.svg" alt="Nischhal Raj Subba's public GitHub milestones">
 
 <sub>Core metrics, contribution graph, language stats, badges, and milestone cards are self-hosted in this repository and refreshed automatically from GitHub's API. The streak card is the only external live widget above. Public figures do not include private professional work.</sub>
 
 ---
 
-## Selected Work
-
-<a href="https://nischhalsubba.com.np/#work">
-  <img width="100%" src="./profile/project-grid.svg" alt="Selected product work by Nischhal Raj Subba">
-</a>
-
-<p align="center">
-  <a href="https://github.com/Nischhalsubba/design-ops-orchestrator"><strong>DesignOps Orchestrator</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nischhalsubba/HR-Payroll-Management"><strong>HR Payroll</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nischhalsubba/Napiyo"><strong>Napiyo</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nischhalsubba/nischhalsubba.com.np"><strong>Portfolio</strong></a>
-</p>
-
----
-
-### Public tools
-
-- **[BindForge NW](https://github.com/Nischhalsubba/BindForge-NW)** — local-first Neverwinter keybind workbench with key capture, conflict review, and reversible command exports. [Try the app](https://neverwinterkeybind.netlify.app).
-- **[Nepal Work Atlas](https://github.com/Nischhalsubba/Nepal-Work-Atlas)** — Nepal labor-market data explorer that separates official employment statistics from individually verified hiring evidence.
-
-## Design Credentials
+## 05 — Design Credentials
 
 <a href="https://app.uxcel.com/ux/nischhal">
   <img width="100%" src="./profile/uxcel-achievements.svg" alt="Nischhal Raj Subba's Uxcel design credentials and achievements">
 </a>
 
-<p align="center">
+<p>
   <a href="https://uxcel.com/designer-rankings/past-winners"><strong>Uxcel Hall of Fame ↗</strong></a>
   &nbsp;·&nbsp;
   <a href="https://app.uxcel.com/ux/nischhal"><strong>Full Uxcel profile ↗</strong></a>
 </p>
+
+<details>
+<summary><strong>Recognition, certifications & continuing development — full record</strong></summary>
 
 ### 01 — Recognition & community contribution
 
@@ -174,20 +195,11 @@ Annual awards are historical achievements, not permanent or current leaderboard 
 
 [Professional portfolio & case studies](https://nischhalsubba.com.np/)
 
-### Toolkit
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer">
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop">
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Illustrator">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Accessibility-111318?style=for-the-badge" alt="Accessibility">
-</p>
+</details>
 
 ---
 
-## Writing
+## 06 — Writing
 
 I write practical notes about the parts of product design that become expensive when they stay ambiguous.
 
