@@ -6,7 +6,7 @@
 
 # Nischhal Raj Subba
 
-**Senior Product Designer** · Kathmandu — Remote
+**Lead Product Designer at Idealaya** · Kathmandu — Remote
 
 I design complex products so people can make clear decisions. Seven-plus years across SaaS, fintech, Web3, and enterprise software — multi-role workflows, permissions, dense information, high-trust actions, system states, and design-to-engineering delivery.
 
@@ -37,7 +37,7 @@ My work sits where products stop being simple. I collaborate with product manage
 - **Education** — BA (Hons) Business Management, University of Wolverhampton.
 - **Continuing practice** — AI-assisted design, generative interfaces, design automation, and design-to-code workflows.
 
-Open to remote senior and lead product design roles, and selected collaborations.
+Open to remote lead product design roles, and selected collaborations.
 
 ## Toolkit
 
