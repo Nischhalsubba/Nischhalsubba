@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Lead Product Designer at Idealaya · Kathmandu — Remote</strong><br>
+  <strong>Freelance Lead Product Designer · Kathmandu — Remote</strong><br>
   I design complex products so people can make clear decisions.
 </p>
 
@@ -43,10 +43,10 @@ Seven-plus years across SaaS, fintech, Web3, and enterprise software — multi-r
 - **Product strategy and UX** — research, information architecture, interaction design, accessible interfaces, prototyping, validation, and recovery journeys.
 - **Design systems and engineering** — Figma, IBM Carbon, semantic tokens, reusable components, responsive behavior, and implementation QA.
 - **Frontend** — HTML, CSS, JavaScript, TypeScript, and React.
-- **Selected experience** — enterprise software at Idealaya, Web3 product and website design at Mokshya Protocol, and UX leadership at Tegzy.
+- **Selected experience** — enterprise software at Idealaya (Aug–Dec 2025), Web3 product and website design at Mokshya Protocol, and UX leadership at Tegzy.
 - **Education** — BA (Hons) Business Management, University of Wolverhampton.
 
-Open to remote lead product design roles, and selected collaborations.
+Available for freelance lead product design engagements and selected collaborations.
 
 ## Toolkit
 
